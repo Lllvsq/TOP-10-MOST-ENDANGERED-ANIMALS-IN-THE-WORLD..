@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northern White Rhino | Wildlife Guardians</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">WILDLIFE GUARDIANS</a>
+    <nav><a href="index.html">Home</a><a href="index.html#animals">Animals</a><a href="index.html#about">About Us</a><a href="index.html#contact">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="index.html#animals">← Back to all animals</a>
+  <div class="two-col">
+    <div>
+      <div class="eyebrow">Animal #2 • Wildlife profile</div>
+      <h1>Northern White Rhino</h1>
+      <p><em>Ceratotherium simum cottoni</em></p>
+      <span class="status">Functionally extinct</span>
+      <p>The northern white rhinoceros is a subspecies of white rhino. Only two known females remain, so natural reproduction is no longer possible. Scientists are working on assisted reproduction to try to save the subspecies.</p>
+      <div class="fact"><strong>Where it lives</strong>Historically Central Africa; the last two known individuals are in Kenya</div>
+      <div class="fact"><strong>Estimated population</strong>2 known females; no living males</div>
+    </div>
+    <img class="detail-img" src="../ANIMALS%20IMAGE/northern-white-rhino.jpg" alt="Northern White Rhino">
+  </div>
+  <section class="info-panel">
+    <h2>Why is it endangered?</h2>
+    <p>Decades of poaching for horns, habitat loss, and the loss of breeding individuals.</p>
+    <h2>How can we help?</h2>
+    <p>Never buy rhino horn products, support anti-poaching work, and protect remaining rhino habitats.</p>
+    <p class="source"><strong>Learn more:</strong> <a class="text-link" href="https://www.savetherhino.org/rhino-info/population-figures/" target="_blank" rel="noopener">Conservation information source</a></p>
+  </section>
+  <a class="btn" href="index.html#animals">Explore another animal</a>
+</main>
+<footer><div class="footer-inner"><div><strong>WILDLIFE GUARDIANS</strong><p class="small">Every species matters. Every action counts.</p></div><div><p>Created by: Paul Rabulan</p><p>Contact: 0987654321</p></div></div></footer>
+</body>
+</html>

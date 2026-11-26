@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 10 Most Endangered Animals | Paul Rabulan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">WILDLIFE GUARDIANS</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#animals">Animals</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">Protect wildlife • Protect our future</div>
+    <h1>Top 10 Most Endangered Animals in the World</h1>
+    <p>Meet ten extraordinary animals facing a serious risk of extinction. Learn where they live, why their populations are declining, and how people can help protect them.</p>
+    <a class="btn" href="#animals">Explore the Animals</a>
+  </section>
+  <section class="wrap" id="animals">
+    <h2 class="section-title">Meet the 10 Endangered Animals</h2>
+    <p class="section-intro">Select any animal photo or card to open its information page. Population figures are estimates and may change as new surveys become available. This is an educational selection, not an official global ranking.</p>
+    <div class="grid">
+      
+      <article class="animal-card">
+        <a href="yangtze-giant-softshell-turtle.html" aria-label="Read about Yangtze Giant Softshell Turtle">
+          <img src="../ANIMALS%20IMAGE/yangtze-giant-softshell-turtle.jpg" alt="Yangtze Giant Softshell Turtle">
+          <div class="card-body">
+            <div class="rank">Animal #1</div>
+            <h3>Yangtze Giant Softshell Turtle</h3>
+            <p><em>Rafetus swinhoei</em></p>
+            <span class="status">Critically Endangered</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="northern-white-rhino.html" aria-label="Read about Northern White Rhino">
+          <img src="../ANIMALS%20IMAGE/northern-white-rhino.jpg" alt="Northern White Rhino">
+          <div class="card-body">
+            <div class="rank">Animal #2</div>
+            <h3>Northern White Rhino</h3>
+            <p><em>Ceratotherium simum cottoni</em></p>
+            <span class="status">Functionally extinct</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="vaquita.html" aria-label="Read about Vaquita">
+          <img src="../ANIMALS%20IMAGE/vaquita.jpg" alt="Vaquita">
+          <div class="card-body">
+            <div class="rank">Animal #3</div>
+            <h3>Vaquita</h3>
+            <p><em>Phocoena sinus</em></p>
+            <span class="status">Critically Endangered</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="red-wolf.html" aria-label="Read about Red Wolf">
+          <img src="../ANIMALS%20IMAGE/red-wolf.jpg" alt="Red Wolf">
+          <div class="card-body">
+            <div class="rank">Animal #4</div>
+            <h3>Red Wolf</h3>
+            <p><em>Canis rufus</em></p>
+            <span class="status">Endangered</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="sumatran-rhino.html" aria-label="Read about Sumatran Rhino">
+          <img src="../ANIMALS%20IMAGE/sumatran-rhino.jpg" alt="Sumatran Rhino">
+          <div class="card-body">
+            <div class="rank">Animal #5</div>
+            <h3>Sumatran Rhino</h3>
+            <p><em>Dicerorhinus sumatrensis</em></p>
+            <span class="status">Critically Endangered</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="hainan-gibbon.html" aria-label="Read about Hainan Gibbon">
+          <img src="../ANIMALS%20IMAGE/hainan-gibbon.jpg" alt="Hainan Gibbon">
+          <div class="card-body">
+            <div class="rank">Animal #6</div>
+            <h3>Hainan Gibbon</h3>
+            <p><em>Nomascus hainanus</em></p>
+            <span class="status">Critically Endangered</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="javan-rhino.html" aria-label="Read about Javan Rhino">
+          <img src="../ANIMALS%20IMAGE/javan-rhino.jpg" alt="Javan Rhino">
+          <div class="card-body">
+            <div class="rank">Animal #7</div>
+            <h3>Javan Rhino</h3>
+            <p><em>Rhinoceros sondaicus</em></p>
+            <span class="status">Critically Endangered</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="rices-whale.html" aria-label="Read about Rice&#x27;s Whale">
+          <img src="../ANIMALS%20IMAGE/rices-whale.jpg" alt="Rice&#x27;s Whale">
+          <div class="card-body">
+            <div class="rank">Animal #8</div>
+            <h3>Rice&#x27;s Whale</h3>
+            <p><em>Balaenoptera ricei</em></p>
+            <span class="status">Endangered</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="addax.html" aria-label="Read about Addax">
+          <img src="../ANIMALS%20IMAGE/addax.jpg" alt="Addax">
+          <div class="card-body">
+            <div class="rank">Animal #9</div>
+            <h3>Addax</h3>
+            <p><em>Addax nasomaculatus</em></p>
+            <span class="status">Critically Endangered</span>
+          </div>
+        </a>
+      </article>
+      <article class="animal-card">
+        <a href="saola.html" aria-label="Read about Saola">
+          <img src="../ANIMALS%20IMAGE/saola.jpg" alt="Saola">
+          <div class="card-body">
+            <div class="rank">Animal #10</div>
+            <h3>Saola</h3>
+            <p><em>Pseudoryx nghetinhensis</em></p>
+            <span class="status">Critically Endangered</span>
+          </div>
+        </a>
+      </article>
+    </div>
+    <section class="info-panel" id="about">
+      <h2>About Us</h2>
+      <p><strong>Wildlife Guardians</strong> is an educational website created to raise awareness about animals that are at risk of disappearing. Our goal is to help visitors understand the threats wildlife faces and encourage simple actions that support conservation.</p>
+      <p>This website was created by <strong>Paul Rabulan</strong> as an awareness and learning project.</p>
+    </section>
+    <section class="info-panel" id="contact">
+      <h2>Contact Us</h2>
+      <p>Have a question or want to learn more about wildlife conservation? Get in touch.</p>
+      <div class="fact"><strong>Contact Number</strong>0987654321</div>
+      <div class="fact"><strong>Email</strong>paulrabulan@gmail.com <span class="small">(sample address — replace with your actual email)</span></div>
+    </section>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div><strong>WILDLIFE GUARDIANS</strong><p class="small">Every species matters. Every action counts.</p></div>
+    <div><p>Created by: Paul Rabulan</p><p>Contact: 0987654321</p></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rice&#x27;s Whale | Wildlife Guardians</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">WILDLIFE GUARDIANS</a>
+    <nav><a href="index.html">Home</a><a href="index.html#animals">Animals</a><a href="index.html#about">About Us</a><a href="index.html#contact">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="index.html#animals">← Back to all animals</a>
+  <div class="two-col">
+    <div>
+      <div class="eyebrow">Animal #8 • Wildlife profile</div>
+      <h1>Rice&#x27;s Whale</h1>
+      <p><em>Balaenoptera ricei</em></p>
+      <span class="status">Endangered</span>
+      <p>Rice&#x27;s whale is a baleen whale that lives year-round in the Gulf of Mexico. It was recognized as a distinct species in 2021 and has a very small population.</p>
+      <div class="fact"><strong>Where it lives</strong>Gulf of Mexico</div>
+      <div class="fact"><strong>Estimated population</strong>Approximately 50 individuals in the latest published abundance estimate</div>
+    </div>
+    <img class="detail-img" src="../ANIMALS%20IMAGE/rices-whale.jpg" alt="Rice&#x27;s Whale">
+  </div>
+  <section class="info-panel">
+    <h2>Why is it endangered?</h2>
+    <p>Vessel strikes, underwater noise, oil spills, pollution, and fishing-gear entanglement.</p>
+    <h2>How can we help?</h2>
+    <p>Support marine protected areas, responsible vessel practices, and actions that reduce ocean noise and pollution.</p>
+    <p class="source"><strong>Learn more:</strong> <a class="text-link" href="https://www.fisheries.noaa.gov/southeast/marine-mammal-protection/frequently-asked-questions-rices-whales" target="_blank" rel="noopener">Conservation information source</a></p>
+  </section>
+  <a class="btn" href="index.html#animals">Explore another animal</a>
+</main>
+<footer><div class="footer-inner"><div><strong>WILDLIFE GUARDIANS</strong><p class="small">Every species matters. Every action counts.</p></div><div><p>Created by: Paul Rabulan</p><p>Contact: 0987654321</p></div></div></footer>
+</body>
+</html>

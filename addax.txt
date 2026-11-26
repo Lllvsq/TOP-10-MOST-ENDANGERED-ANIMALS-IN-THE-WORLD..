@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Addax | Wildlife Guardians</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">WILDLIFE GUARDIANS</a>
+    <nav><a href="index.html">Home</a><a href="index.html#animals">Animals</a><a href="index.html#about">About Us</a><a href="index.html#contact">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="index.html#animals">← Back to all animals</a>
+  <div class="two-col">
+    <div>
+      <div class="eyebrow">Animal #9 • Wildlife profile</div>
+      <h1>Addax</h1>
+      <p><em>Addax nasomaculatus</em></p>
+      <span class="status">Critically Endangered</span>
+      <p>The addax is a pale antelope adapted to the harsh Sahara Desert. Its broad hooves help it move across sand, and it can survive in dry conditions with little water.</p>
+      <div class="fact"><strong>Where it lives</strong>Sahara Desert, North Africa</div>
+      <div class="fact"><strong>Estimated population</strong>Fewer than 100 in older wild estimates; current numbers are difficult to confirm</div>
+    </div>
+    <img class="detail-img" src="../ANIMALS%20IMAGE/addax.jpg" alt="Addax">
+  </div>
+  <section class="info-panel">
+    <h2>Why is it endangered?</h2>
+    <p>Unregulated hunting, disturbance, and loss or degradation of its desert habitat.</p>
+    <h2>How can we help?</h2>
+    <p>Support protected desert areas, anti-poaching enforcement, and conservation breeding and reintroduction projects.</p>
+    <p class="source"><strong>Learn more:</strong> <a class="text-link" href="https://www.iucnredlist.org/" target="_blank" rel="noopener">Conservation information source</a></p>
+  </section>
+  <a class="btn" href="index.html#animals">Explore another animal</a>
+</main>
+<footer><div class="footer-inner"><div><strong>WILDLIFE GUARDIANS</strong><p class="small">Every species matters. Every action counts.</p></div><div><p>Created by: Paul Rabulan</p><p>Contact: 0987654321</p></div></div></footer>
+</body>
+</html>

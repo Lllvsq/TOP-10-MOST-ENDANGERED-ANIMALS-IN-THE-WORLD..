@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javan Rhino | Wildlife Guardians</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">WILDLIFE GUARDIANS</a>
+    <nav><a href="index.html">Home</a><a href="index.html#animals">Animals</a><a href="index.html#about">About Us</a><a href="index.html#contact">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="index.html#animals">← Back to all animals</a>
+  <div class="two-col">
+    <div>
+      <div class="eyebrow">Animal #7 • Wildlife profile</div>
+      <h1>Javan Rhino</h1>
+      <p><em>Rhinoceros sondaicus</em></p>
+      <span class="status">Critically Endangered</span>
+      <p>The Javan rhino is one of the rarest large mammals. Almost the entire known population lives in one protected area, which makes the species vulnerable to disease, natural disasters, and other sudden threats.</p>
+      <div class="fact"><strong>Where it lives</strong>Ujung Kulon National Park, Indonesia</div>
+      <div class="fact"><strong>Estimated population</strong>About 50 individuals</div>
+    </div>
+    <img class="detail-img" src="../ANIMALS%20IMAGE/javan-rhino.jpg" alt="Javan Rhino">
+  </div>
+  <section class="info-panel">
+    <h2>Why is it endangered?</h2>
+    <p>Extremely limited habitat, poaching risk, disease, and natural disasters.</p>
+    <h2>How can we help?</h2>
+    <p>Support habitat protection, careful population monitoring, and strong protection of its remaining range.</p>
+    <p class="source"><strong>Learn more:</strong> <a class="text-link" href="https://iucn.org/press-release/202508/poaching-african-rhinos-down-drought-and-other-threats-drive-losses-globally" target="_blank" rel="noopener">Conservation information source</a></p>
+  </section>
+  <a class="btn" href="index.html#animals">Explore another animal</a>
+</main>
+<footer><div class="footer-inner"><div><strong>WILDLIFE GUARDIANS</strong><p class="small">Every species matters. Every action counts.</p></div><div><p>Created by: Paul Rabulan</p><p>Contact: 0987654321</p></div></div></footer>
+</body>
+</html>

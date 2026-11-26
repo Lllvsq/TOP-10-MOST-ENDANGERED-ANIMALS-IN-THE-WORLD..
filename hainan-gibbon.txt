@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hainan Gibbon | Wildlife Guardians</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">WILDLIFE GUARDIANS</a>
+    <nav><a href="index.html">Home</a><a href="index.html#animals">Animals</a><a href="index.html#about">About Us</a><a href="index.html#contact">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="index.html#animals">← Back to all animals</a>
+  <div class="two-col">
+    <div>
+      <div class="eyebrow">Animal #6 • Wildlife profile</div>
+      <h1>Hainan Gibbon</h1>
+      <p><em>Nomascus hainanus</em></p>
+      <span class="status">Critically Endangered</span>
+      <p>The Hainan gibbon is one of the rarest primates on Earth. It lives in a small area of tropical forest on Hainan Island and depends on healthy, connected forest habitat.</p>
+      <div class="fact"><strong>Where it lives</strong>Hainan Island, China</div>
+      <div class="fact"><strong>Estimated population</strong>44 individuals in 7 groups reported at the end of 2025</div>
+    </div>
+    <img class="detail-img" src="../ANIMALS%20IMAGE/hainan-gibbon.jpg" alt="Hainan Gibbon">
+  </div>
+  <section class="info-panel">
+    <h2>Why is it endangered?</h2>
+    <p>Historical forest loss and fragmentation, along with the risks faced by a very small population.</p>
+    <h2>How can we help?</h2>
+    <p>Protect and restore tropical forest, maintain forest connections, and support long-term monitoring.</p>
+    <p class="source"><strong>Learn more:</strong> <a class="text-link" href="https://en.hainan.gov.cn/englishsite/Updates/202609/64a532c6514b4da6a86dca3ca5448768.shtml" target="_blank" rel="noopener">Conservation information source</a></p>
+  </section>
+  <a class="btn" href="index.html#animals">Explore another animal</a>
+</main>
+<footer><div class="footer-inner"><div><strong>WILDLIFE GUARDIANS</strong><p class="small">Every species matters. Every action counts.</p></div><div><p>Created by: Paul Rabulan</p><p>Contact: 0987654321</p></div></div></footer>
+</body>
+</html>
